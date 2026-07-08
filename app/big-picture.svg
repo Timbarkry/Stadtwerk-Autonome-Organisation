@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" font-family="Inter, Segoe UI, system-ui, sans-serif">
+  <defs>
+    <symbol id="person" viewBox="0 0 40 50">
+      <circle cx="20" cy="12" r="9"/>
+      <path d="M4 50 C4 32 36 32 36 50 Z"/>
+    </symbol>
+    <symbol id="box" viewBox="0 0 160 70">
+      <rect x="1.5" y="1.5" width="157" height="67" rx="9" fill="#E8F0FC" stroke="#2F6BD8" stroke-width="2"/>
+      <circle cx="22" cy="22" r="5" fill="#2F6BD8"/>
+      <rect x="40" y="18" width="100" height="7" rx="3" fill="#9DBBEC"/>
+      <rect x="40" y="34" width="80" height="7" rx="3" fill="#B9CDF0"/>
+      <rect x="40" y="50" width="58" height="7" rx="3" fill="#CFDDF5"/>
+    </symbol>
+    <marker id="triBlue" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0 L8 4 L0 8 Z" fill="#2F6BD8"/>
+    </marker>
+  </defs>
+
+  <!-- Hintergrund (hell, Traineefy) -->
+  <rect width="1600" height="900" fill="#EEF2F7"/>
+
+  <!-- Kopf -->
+  <text x="64" y="52" fill="#2F6BD8" font-size="15" font-weight="700" letter-spacing="0.14em">VISION &#183; PROZESSAUTONOMIE IM STADTWERK</text>
+  <text x="64" y="92" fill="#16233F" font-size="34" font-weight="700">Dezentrale KI-Einheiten &#8212; zentrale Aufsicht</text>
+  <text x="64" y="122" fill="#55617A" font-size="17">Jeder Fachbereich arbeitet mit einer eigenen souver&#228;nen KI &#8212; der Leitstand &#252;berwacht und steuert zentral.</text>
+
+  <!-- Souveränitäts-Siegel -->
+  <rect x="1178" y="34" width="358" height="34" rx="17" fill="#FFFFFF" stroke="#DCE3EC"/>
+  <text x="1196" y="56" font-size="14" fill="#55617A">&#128274; Daten bleiben im Haus &#183; KRITIS &#183; DSGVO &#183; NIS2</text>
+
+  <!-- ================= LEITSTAND (oben, Mensch/Aufsicht = Kupfer) ================= -->
+  <rect x="64" y="150" width="1472" height="120" rx="12" fill="#FFFFFF" stroke="#DCE3EC"/>
+  <rect x="64" y="150" width="1472" height="4" rx="2" fill="#B4712E"/>
+  <text x="88" y="182" fill="#B4712E" font-size="13" font-weight="700" letter-spacing="0.1em">ZENTRALER LEITSTAND &#8212; MENSCHLICHE AUFSICHT</text>
+
+  <!-- Widget-Chips -->
+  <g font-size="15" text-anchor="middle">
+    <rect x="88"  y="198" width="236" height="50" rx="8" fill="#F4F7FB" stroke="#DCE3EC"/>
+    <text x="206" y="229" fill="#16233F">KPIs &amp; Monitoring</text>
+    <rect x="340" y="198" width="236" height="50" rx="8" fill="#F4F7FB" stroke="#DCE3EC"/>
+    <text x="458" y="229" fill="#16233F">Eskalationen</text>
+    <rect x="592" y="198" width="236" height="50" rx="8" fill="#F4F7FB" stroke="#DCE3EC"/>
+    <text x="710" y="229" fill="#16233F">Betriebsmodus L0 &#8594; L5</text>
+    <rect x="844" y="198" width="236" height="50" rx="8" fill="#F4F7FB" stroke="#DCE3EC"/>
+    <text x="962" y="229" fill="#16233F">Audit-Trail</text>
+  </g>
+
+  <!-- Aufsicht-Person + Mini-Dashboard -->
+  <rect x="1140" y="190" width="150" height="66" rx="8" fill="#F4F7FB" stroke="#DCE3EC"/>
+  <rect x="1156" y="232" width="18" height="12" fill="#2F6BD8"/>
+  <rect x="1180" y="224" width="18" height="20" fill="#2F6BD8"/>
+  <rect x="1204" y="216" width="18" height="28" fill="#2F6BD8"/>
+  <rect x="1228" y="228" width="18" height="16" fill="#2F6BD8"/>
+  <polyline points="1156,214 1180,208 1204,202 1228,210 1252,204" fill="none" stroke="#B4712E" stroke-width="2"/>
+  <use href="#person" x="1320" y="192" width="42" height="52" fill="#B4712E"/>
+  <text x="1420" y="228" fill="#55617A" font-size="15">Sachbearbeiter:in</text>
+  <text x="1420" y="247" fill="#8892A3" font-size="13">&amp; Aufsicht</text>
+
+  <!-- Legende Richtungen (oben) -->
+  <line x1="239"  y1="360" x2="239"  y2="274" stroke="#C4CCD8" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#triBlue)"/>
+  <line x1="1361" y1="360" x2="1361" y2="274" stroke="#C4CCD8" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#triBlue)"/>
+  <line x1="600"  y1="360" x2="600"  y2="274" stroke="#C4CCD8" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#triBlue)"/>
+  <line x1="1000" y1="360" x2="1000" y2="274" stroke="#C4CCD8" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#triBlue)"/>
+  <rect x="614" y="283" width="372" height="60" rx="10" fill="#FFFFFF" stroke="#DCE3EC"/>
+  <text x="800" y="309" text-anchor="middle" font-size="14.5">
+    <tspan fill="#2F6BD8" font-weight="700">&#8593; </tspan><tspan fill="#55617A">Ergebnisse &#183; Konfidenz &#183; Eskalationen</tspan>
+  </text>
+  <text x="800" y="331" text-anchor="middle" font-size="14.5">
+    <tspan fill="#B4712E" font-weight="700">&#8595; </tspan><tspan fill="#55617A">Entscheidungen &#183; Autonomie-Stufe (L0&#8211;L5)</tspan>
+  </text>
+
+  <!-- ================= FACHBEREICHE (Mitte, dezentrale KI = blau) ================= -->
+  <!-- Karte 1 -->
+  <g>
+    <rect x="64" y="360" width="350" height="290" rx="12" fill="#FFFFFF" stroke="#DCE3EC"/>
+    <rect x="64" y="360" width="350" height="4" rx="2" fill="#2F6BD8"/>
+    <text x="84" y="394" fill="#16233F" font-size="18" font-weight="700">Marktkommunikation</text>
+    <line x1="84" y1="406" x2="394" y2="406" stroke="#E7ECF3"/>
+    <use href="#person" x="120" y="426" width="30" height="38" fill="#9AA4B4"/>
+    <rect x="112" y="464" width="66" height="8" rx="3" fill="#C4CCD8"/>
+    <rect x="126" y="442" width="34" height="24" rx="3" fill="#D3DBE6"/>
+    <use href="#person" x="264" y="426" width="30" height="38" fill="#9AA4B4"/>
+    <rect x="256" y="464" width="66" height="8" rx="3" fill="#C4CCD8"/>
+    <rect x="270" y="442" width="34" height="24" rx="3" fill="#D3DBE6"/>
+    <use href="#box" x="164" y="500" width="150" height="60"/>
+    <text x="239" y="594" text-anchor="middle" fill="#16233F" font-size="14" font-weight="700">Souver&#228;ne KI-Einheit</text>
+    <text x="239" y="614" text-anchor="middle" fill="#8892A3" font-size="12.5">on-premise &#183; lokal betrieben</text>
+  </g>
+  <!-- Karte 2 -->
+  <g>
+    <rect x="438" y="360" width="350" height="290" rx="12" fill="#FFFFFF" stroke="#DCE3EC"/>
+    <rect x="438" y="360" width="350" height="4" rx="2" fill="#2F6BD8"/>
+    <text x="458" y="394" fill="#16233F" font-size="18" font-weight="700">Netzanschluss</text>
+    <line x1="458" y1="406" x2="768" y2="406" stroke="#E7ECF3"/>
+    <use href="#person" x="494" y="426" width="30" height="38" fill="#9AA4B4"/>
+    <rect x="486" y="464" width="66" height="8" rx="3" fill="#C4CCD8"/>
+    <rect x="500" y="442" width="34" height="24" rx="3" fill="#D3DBE6"/>
+    <use href="#person" x="638" y="426" width="30" height="38" fill="#9AA4B4"/>
+    <rect x="630" y="464" width="66" height="8" rx="3" fill="#C4CCD8"/>
+    <rect x="644" y="442" width="34" height="24" rx="3" fill="#D3DBE6"/>
+    <use href="#box" x="538" y="500" width="150" height="60"/>
+    <text x="613" y="594" text-anchor="middle" fill="#16233F" font-size="14" font-weight="700">Souver&#228;ne KI-Einheit</text>
+    <text x="613" y="614" text-anchor="middle" fill="#8892A3" font-size="12.5">on-premise &#183; lokal betrieben</text>
+  </g>
+  <!-- Karte 3 -->
+  <g>
+    <rect x="812" y="360" width="350" height="290" rx="12" fill="#FFFFFF" stroke="#DCE3EC"/>
+    <rect x="812" y="360" width="350" height="4" rx="2" fill="#2F6BD8"/>
+    <text x="832" y="394" fill="#16233F" font-size="18" font-weight="700">Kundenservice</text>
+    <line x1="832" y1="406" x2="1142" y2="406" stroke="#E7ECF3"/>
+    <use href="#person" x="868" y="426" width="30" height="38" fill="#9AA4B4"/>
+    <rect x="860" y="464" width="66" height="8" rx="3" fill="#C4CCD8"/>
+    <rect x="874" y="442" width="34" height="24" rx="3" fill="#D3DBE6"/>
+    <use href="#person" x="1012" y="426" width="30" height="38" fill="#9AA4B4"/>
+    <rect x="1004" y="464" width="66" height="8" rx="3" fill="#C4CCD8"/>
+    <rect x="1018" y="442" width="34" height="24" rx="3" fill="#D3DBE6"/>
+    <use href="#box" x="912" y="500" width="150" height="60"/>
+    <text x="987" y="594" text-anchor="middle" fill="#16233F" font-size="14" font-weight="700">Souver&#228;ne KI-Einheit</text>
+    <text x="987" y="614" text-anchor="middle" fill="#8892A3" font-size="12.5">on-premise &#183; lokal betrieben</text>
+  </g>
+  <!-- Karte 4 -->
+  <g>
+    <rect x="1186" y="360" width="350" height="290" rx="12" fill="#FFFFFF" stroke="#DCE3EC"/>
+    <rect x="1186" y="360" width="350" height="4" rx="2" fill="#2F6BD8"/>
+    <text x="1206" y="394" fill="#16233F" font-size="18" font-weight="700">Abrechnung &amp; Mahnwesen</text>
+    <line x1="1206" y1="406" x2="1516" y2="406" stroke="#E7ECF3"/>
+    <use href="#person" x="1242" y="426" width="30" height="38" fill="#9AA4B4"/>
+    <rect x="1234" y="464" width="66" height="8" rx="3" fill="#C4CCD8"/>
+    <rect x="1248" y="442" width="34" height="24" rx="3" fill="#D3DBE6"/>
+    <use href="#person" x="1386" y="426" width="30" height="38" fill="#9AA4B4"/>
+    <rect x="1378" y="464" width="66" height="8" rx="3" fill="#C4CCD8"/>
+    <rect x="1392" y="442" width="34" height="24" rx="3" fill="#D3DBE6"/>
+    <use href="#box" x="1286" y="500" width="150" height="60"/>
+    <text x="1361" y="594" text-anchor="middle" fill="#16233F" font-size="14" font-weight="700">Souver&#228;ne KI-Einheit</text>
+    <text x="1361" y="614" text-anchor="middle" fill="#8892A3" font-size="12.5">on-premise &#183; lokal betrieben</text>
+  </g>
+
+  <!-- Verbindungen Fachbereiche <-> Prozesse -->
+  <line x1="239"  y1="650" x2="239"  y2="700" stroke="#C4CCD8" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="613"  y1="650" x2="613"  y2="700" stroke="#C4CCD8" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="987"  y1="650" x2="987"  y2="700" stroke="#C4CCD8" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="1361" y1="650" x2="1361" y2="700" stroke="#C4CCD8" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- ================= PROZESSLAST (unten, neutral) ================= -->
+  <rect x="64" y="700" width="1472" height="86" rx="12" fill="#E6EBF2" stroke="#DCE3EC"/>
+  <text x="88" y="730" fill="#8892A3" font-size="13" font-weight="700" letter-spacing="0.1em">MARKTPARTNER &#183; KUNDEN &#183; PROZESSE</text>
+  <text x="1512" y="730" text-anchor="end" fill="#8892A3" font-size="13">&#8593; Eingang &#183; &#8595; automatische Antwort</text>
+  <text x="88" y="765" fill="#55617A" font-size="16">EDIFACT-Nachrichten &#183; Netzanschluss-Antr&#228;ge &#183; Kundenanfragen &#183; Zahlungen &amp; Mahnungen</text>
+
+  <!-- ================= VISION-STATEMENT ================= -->
+  <rect x="64" y="810" width="1472" height="58" rx="12" fill="#FBF4EA" stroke="#EBD9BF"/>
+  <rect x="64" y="810" width="4" height="58" rx="2" fill="#B4712E"/>
+  <text x="90" y="836" font-size="15.5">
+    <tspan fill="#16233F" font-weight="700">Von der Automatisierung zur Autonomie: </tspan><tspan fill="#55617A">Jeder Fachbereich arbeitet mit einer eigenen, lokalen KI-Einheit &#8212; die Daten bleiben im Haus.</tspan>
+  </text>
+  <text x="90" y="857" font-size="15.5">
+    <tspan fill="#55617A">Der Mensch &#252;berwacht zentral im Leitstand und bestimmt pro Prozess den </tspan><tspan fill="#16233F" font-weight="700">Grad der Autonomie (L0&#8211;L5).</tspan>
+  </text>
+
+  <!-- Footer: Traineefy-Wortmarke + Claim -->
+  <text x="64" y="890" fill="#8892A3" font-size="13" font-style="italic">Damit aus Werkzeug Partnerschaft wird</text>
+  <text x="1536" y="890" text-anchor="end" font-size="15" font-weight="700"><tspan fill="#16233F">traineefy</tspan><tspan fill="#B4712E">.ai</tspan></text>
+</svg>

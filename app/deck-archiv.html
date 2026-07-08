@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stadtwerk Autonom — Research Talk</title>
+  <link rel="stylesheet" href="vendor/reveal/dist/reset.css">
+  <link rel="stylesheet" href="vendor/reveal/dist/reveal.css">
+  <link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+<div class="reveal">
+  <div class="slides">
+
+    <!-- 1 · Titel / Hook -->
+    <section class="title-slide">
+      <div class="kicker">Research Talk</div>
+      <h1>Die KI-Revolution zur Prozessoptimierung im Stadtwerkesektor<br>
+        <span class="acc">— vom automatisierten zum autonomen Stadtwerk</span></h1>
+      <div class="title-claim">
+        Diese Präsentation redet nicht nur über das autonome Stadtwerk.
+        Sie <strong>führt es live vor</strong> — als erstes Artefakt im Sinne der Design Science Research.
+      </div>
+      <div class="title-meta">[PLATZHALTER: Name] · [PLATZHALTER: Datum] · 25 Min Vortrag + 20 Min Diskussion</div>
+      <aside class="notes">
+        Hook: Nicht mit Folien einsteigen, sondern mit dem Versprechen: „Sie werden heute einem
+        Stadtwerk zusehen, das einen Marktkommunikations-Klärfall ohne menschliches Zutun löst."
+      </aside>
+    </section>
+
+    <!-- 2 · Agenda -->
+    <section>
+      <div class="kicker">Agenda</div>
+      <h2>Vier Stationen — eine davon live</h2>
+      <ul>
+        <li><strong>Warum jetzt?</strong> Der perfekte Sturm im Stadtwerkesektor</li>
+        <li><strong>Live:</strong> Ein Klärfall löst sich selbst — und was „Autonomie" wirklich heißt (L0–L5)</li>
+        <li><strong>Souverän umsetzen:</strong> Modelle, Compliance, Appliance</li>
+        <li><strong>Forschungsprogramm:</strong> Fünf Workstreams, ein Living Lab, meine Rolle</li>
+      </ul>
+    </section>
+
+    <!-- 3 · MODUL 1: Perfekter Sturm -->
+    <section class="demo-slide">
+      <div class="kicker">Warum jetzt?</div>
+      <h2>Der perfekte Sturm — vier Krisen treffen sich</h2>
+      <div class="tiles" id="sturm-root"></div>
+      <p class="sub" style="margin-top:14px">Die Arbeit wächst, die Menschen fehlen, das Geld ist knapp —
+        und gleichzeitig wird agentische KI produktionsreif. <strong style="color:var(--ink)">KI ist hier keine Kostenoptimierung,
+        sondern Kapazitätskompensation.</strong></p>
+      <aside class="notes">
+        Jede Kachel ist belegt (Quelle steht dran). Kernsatz: Nicht „sparen", sondern
+        „ohne KI ist die Arbeit schlicht nicht mehr zu schaffen" — 487.000 unbesetzbare Stellen.
+      </aside>
+    </section>
+
+    <!-- 4 · Prozess-Hotspots -->
+    <section>
+      <div class="kicker">Das Stadtwerk als Prozessorganisation</div>
+      <h2>Wo die Reibung entsteht — und was KI davon kann</h2>
+      <div class="hotspots">
+        <div class="hotspot panel"><span class="h-name">Marktkommunikation &amp; Klärfälle (GPKE, WiM, MaBiS)</span><span class="pill hoch">KI-Eignung: hoch</span></div>
+        <div class="hotspot panel"><span class="h-name">Netzanschluss-Begehren (PV, Speicher, Wärmepumpe)</span><span class="pill hoch">KI-Eignung: hoch</span></div>
+        <div class="hotspot panel"><span class="h-name">Forderungsmanagement &amp; Mahnwesen</span><span class="pill hoch">KI-Eignung: hoch</span></div>
+        <div class="hotspot panel"><span class="h-name">Kundenservice (Anfragen, Wechsel, Beschwerden)</span><span class="pill hoch">KI-Eignung: hoch</span></div>
+        <div class="hotspot panel"><span class="h-name">Netzbetrieb &amp; Redispatch (Prognosen, Engpässe)</span><span class="pill hoch">KI-Eignung: hoch</span></div>
+        <div class="hotspot panel"><span class="h-name">Abrechnung &amp; Legacy-Migration (SAP IS-U)</span><span class="pill">KI-Eignung: mittel</span></div>
+      </div>
+      <p class="sub" style="margin-top:16px">Gemeinsamer Nenner: hohes Fallvolumen + regelbasierte Bearbeitung +
+        strukturierte Daten. Der größte Schmerzpunkt der Branche ist zugleich der am besten automatisierbare —
+        <strong style="color:var(--ink)">sehen wir ihn uns live an.</strong></p>
+      <aside class="notes">Überleitung: „Schmerzpunkt Nr. 1 laut Priorisierung: die Marktkommunikation.
+        Millionen EDIFACT-Nachrichten, hohes Klärfallvolumen. Genau da starten wir jetzt."</aside>
+    </section>
+
+    <!-- 5 · MODUL 2: Klärfall-Agent (LIVE) -->
+    <section class="demo-slide">
+      <div class="kicker">Live-Demo · Marktkommunikation</div>
+      <h2>Ein Klärfall löst sich selbst</h2>
+      <div id="klaerfall-root"></div>
+      <aside class="notes">
+        Szenario 1: Stammdaten-Inkonsistenz → läuft komplett automatisch durch (Konfidenz 94 %).
+        Szenario 2: LFW24-Terminkonflikt → Konfidenz 58 %, Eskalation an den Menschen —
+        Governance-Moment! Auf „Vorschlag bestätigen" klicken: „Der Mensch brauchte 20 Sekunden, nicht 45 Minuten."
+        EDIFACT-Zeilen bei Bedarf mit der Maus überfahren → Erklärung erscheint.
+      </aside>
+    </section>
+
+    <!-- 6 · Groß denken -->
+    <section>
+      <div class="kicker">Groß denken</div>
+      <h2>Von Automatisierung zu Autonomie</h2>
+      <ul>
+        <li>Der Finanzsektor macht es vor: <strong>„Lights-out Finance"</strong> — Buchhaltung ohne Buchhalter:innen im Tagesgeschäft</li>
+        <li>Übertragen auf die Versorgungswirtschaft: das <strong>„Lights-out Utility"</strong> — das autonome Stadtwerk</li>
+        <li>Der Unterschied ist kategorial: Automatisierung beschleunigt <em>Teilschritte</em> —
+            Autonomie verantwortet <strong>Ende-zu-Ende-Prozesse</strong> unter menschlicher Aufsicht</li>
+      </ul>
+      <p class="sub" style="margin-top:14px">Aber „autonom" ist keine Ja/Nein-Frage — es ist eine Skala.
+        Und die sieht so aus:</p>
+      <aside class="notes">Brücke zur zentralen wissenschaftlichen Eigenleistung: das Reifegradmodell.</aside>
+    </section>
+
+    <!-- 7 · MODUL 3: Reifegradmodell (INTERAKTIV) -->
+    <section class="demo-slide">
+      <div class="kicker">Referenzmodell · interaktiv</div>
+      <h2>Reifegradmodell der Prozessautonomie L0–L5</h2>
+      <div id="reifegrad-root"></div>
+      <aside class="notes">
+        Langsam durchklicken L0 → L5. Bei L3: „Hier stehen die Pioniere heute." Bei L4: „Das haben Sie
+        eben live gesehen — Eskalation unter Schwellwert." Bei L5: „Die Mensch-Bahn ist leer — Policy statt
+        Sachbearbeitung." Wichtig: Governance-Meter steigt mit — Autonomie ohne Aufsichtsforschung ist fahrlässig (WS4).
+        Fußnote erwähnen: KPI-Werte sind Modellannahmen → Living Lab validiert sie. Das ist das DSR-Artefakt Nr. 1.
+      </aside>
+    </section>
+
+    <!-- 8 · Zielbild + Leuchtturm-Wetten -->
+    <section>
+      <div class="kicker">Zielbild</div>
+      <h2>Das autonome Stadtwerk — drei Leuchtturm-Wetten</h2>
+      <ul>
+        <li><strong>Autonome Marktkommunikation:</strong> Klärfallquote gegen null, Antwortzeiten in Sekunden — Sie haben den Anfang gesehen</li>
+        <li><strong>Autonomer Netzanschluss-Prozess:</strong> Netzverträglichkeitsprüfung als Agenten-Triage statt monatelangem Rückstau</li>
+        <li><strong>Selbstoptimierender Netzbetrieb:</strong> Prognose, Redispatch und Instandhaltung als lernendes System (digitaler Zwilling)</li>
+      </ul>
+      <p class="sub" style="margin-top:14px">Dazu: „self-driving back office", generativer Co-Pilot für jede Wissensarbeit,
+        Multi-Agenten-Orchestrierung als Betriebsmodell.</p>
+      <aside class="notes">Wetten bewusst als „Wetten" framen — visionär, aber falsifizierbar. Jede Wette wird später einem Workstream zugeordnet.</aside>
+    </section>
+
+    <!-- 9 · Architektur-Blueprint -->
+    <section>
+      <div class="kicker">Umsetzung</div>
+      <h2>Der Architektur-Blueprint — was Sie eben gesehen haben</h2>
+      <div class="arch">
+        <div class="arch-box panel"><div class="a-name">On-Prem-LLM</div><div class="a-desc">Open-Weight-Modell,<br>lokal betrieben</div></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box panel"><div class="a-name">RAG</div><div class="a-desc">Regelwerke &amp; interne Daten<br>als Wissensbasis</div></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box panel"><div class="a-name">Agenten-Orchestrierung</div><div class="a-desc">Ende-zu-Ende-Prozess-<br>ausführung mit Werkzeugen</div></div>
+        <div class="arch-arrow">→</div>
+        <div class="arch-box panel"><div class="a-name">Guardrails</div><div class="a-desc">Konfidenz-Schwellwerte,<br>Policies, Audit-Trail</div></div>
+      </div>
+      <div class="arch-loop">Menschliche Aufsicht: human-<strong>in</strong>-the-loop → human-<strong>on</strong>-the-loop → human-<strong>out-of</strong>-the-loop — gestuft nach Reifegrad L0–L5</div>
+      <aside class="notes">Rückbezug: Jede Box war in der Demo sichtbar (RAG = Regelwerk-Station, Guardrail = 90-%-Schwellwert).</aside>
+    </section>
+
+    <!-- 10 · Modell-Alternativen + Appliance (Modul 4 folgt hier) -->
+    <section>
+      <div class="kicker">Umsetzungsalternativen</div>
+      <h2>Souveränität ist eine Architekturentscheidung</h2>
+      <table class="cmp">
+        <tr><th></th><th>US-Frontier (GPT, Claude, Gemini)</th><th>Open-Weight (Qwen, DeepSeek, Mistral, Teuken)</th></tr>
+        <tr><td>Leistung</td><td>Spitzenklasse</td><td>für strukturierte Utility-Prozesse ausreichend bis stark</td></tr>
+        <tr><td>Betrieb</td><td>Cloud, laufende Kosten, Datenabfluss</td><td>lokal/On-Premise, eigene Daten bleiben im Haus</td></tr>
+        <tr><td>KRITIS / NIS2 / DSGVO</td><td>vertraglich abzusichern, heikel</td><td>compliance-freundlich — Daten verlassen das Netz nicht</td></tr>
+        <tr><td>Passung Stadtwerk</td><td>Pilot &amp; Benchmark-Referenz</td><td><strong>Zielarchitektur — empirisch zu belegen (WS3)</strong></td></tr>
+      </table>
+      <div class="appliance-teaser panel">
+        <div class="at-nums">
+          <div class="at-num">~5.000 €<small>Appliance-Hardware</small></div>
+          <div class="at-num">200 W<small>Leistungsaufnahme</small></div>
+          <div class="at-num">~6 Mon.<small>Break-even vs. Cloud-GPU</small></div>
+        </div>
+        <div class="at-these"><strong>Demokratisierungs-These:</strong> Erst das Appliance-Modell bringt die KI-Revolution
+          auch ins 40-Personen-Stadtwerk — nicht nur zu den Großen. <em>[Modul 4: LLM-Replay-Demo folgt hier]</em></div>
+      </div>
+      <aside class="notes">Sprachregelung: „compliance-freundlich", NICHT „konform". Angriffsfläche US-Hardware
+        selbst ansprechen → wird Diskussionsthese 3. Modul 4 (Replay) wird hier eingebaut.</aside>
+    </section>
+
+    <!-- 11 · Forschungsprogramm -->
+    <section>
+      <div class="kicker">Forschungsprogramm</div>
+      <h2>Fünf Workstreams — eine Methodik-Klammer: DSR</h2>
+      <div class="ws-grid">
+        <div class="ws-card panel"><div class="w-id">WS1</div><div class="w-name">Process Intelligence &amp; Mining für Utilities</div><div class="w-desc">Evidenzbasis: Wo lohnt Autonomie? (Prozess-Mining)</div></div>
+        <div class="ws-card panel"><div class="w-id">WS2</div><div class="w-name">Agentische KI &amp; autonome Prozessausführung</div><div class="w-desc">Artefakte wie die heutige Demo — Ende-zu-Ende (DSR)</div></div>
+        <div class="ws-card panel"><div class="w-id">WS3</div><div class="w-name">Souveräne, effiziente KI-Infrastruktur</div><div class="w-desc">Benchmarking Open-Weight vs. Frontier: Qualität, Kosten, Energie/Fall</div></div>
+        <div class="ws-card panel"><div class="w-id">WS4</div><div class="w-name">Mensch-KI-Kollaboration &amp; Governance</div><div class="w-desc">Aufsichtsmechanismen je Reifegrad (ADR, Fallstudien)</div></div>
+        <div class="ws-card panel"><div class="w-id">WS5</div><div class="w-name">Nachhaltigkeit &amp; Green IS</div><div class="w-desc">„Energie pro bearbeitetem Fall" als neue Messgröße</div></div>
+      </div>
+      <div class="placeholder">Je Workstream: Leitfrage, Methode, erstes Projekt, Förderlinie — Ausarbeitung Spur B des Projektplans.</div>
+      <aside class="notes">Anschlussfähigkeit explizit machen: WS1 → Prozess-Mining-Schwerpunkt, WS5 → Green-IS-Schwerpunkt, Klammer DSR → DSR-/BPM-Schwerpunkt.</aside>
+    </section>
+
+    <!-- 12 · Living Lab + Publikationsstrategie -->
+    <section>
+      <div class="kicker">Forschungsinfrastruktur &amp; Wirkung</div>
+      <h2>Living Lab: identische Appliances als Testbed</h2>
+      <ul>
+        <li><strong>Living Lab</strong> mit Partner-Stadtwerken: jedes erhält eine identische souveräne KI-Appliance —
+            gleiche Hardware, vergleichbare Feldexperimente</li>
+        <li><strong>Förderoptionen:</strong> BMBF, BMWK, EU Horizon, DFG, Industrie-Co-Funding</li>
+        <li><strong>Publikationsstrategie:</strong> ICIS / ECIS / WI / HICSS · BISE · konsequenter Praxis-Transfer</li>
+      </ul>
+      <div class="placeholder">Partner-Modell, Zeitplan und konkrete Förderlinien — Ausarbeitung Spur B.</div>
+    </section>
+
+    <!-- 13 · Persönliche Rolle -->
+    <section>
+      <div class="kicker">Meine Rolle</div>
+      <h2>Artefakt-Architekt:in zwischen Praxis und Forschung</h2>
+      <ul>
+        <li><strong>Arbeitsweise:</strong> Diese Demo entstand in kurzer Zeit — mit agentischer KI als Werkzeug.
+            Genau diese Arbeitsweise bringe ich ins Programm ein: <em>bauen, messen, publizieren</em>.</li>
+        <li><strong>Forschungsfrage(n):</strong> [PLATZHALTER: 1–2 persönliche Forschungsfragen aus Abschnitt 6.6 der Projektbeschreibung]</li>
+        <li><strong>Methoden:</strong> Design Science Research · Prozess-Mining · Benchmarking · Feldexperimente</li>
+      </ul>
+      <div class="placeholder">Werdegang, Motivation, Rollenwunsch — Personalisierung (Spur D des Projektplans).</div>
+    </section>
+
+    <!-- 14 · Kernbotschaften -->
+    <section>
+      <div class="kicker">Kernbotschaften</div>
+      <h2>Drei Sätze zum Mitnehmen</h2>
+      <ul>
+        <li><strong>1 —</strong> Der Fachkräftemangel macht Prozessautonomie vom Effizienzthema zur <strong>Überlebensfrage</strong> der Stadtwerke.</li>
+        <li><strong>2 —</strong> Der Weg dorthin ist eine <strong>Skala (L0–L5)</strong>, kein Schalter — und jede Stufe braucht das passende Aufsichtsmodell.</li>
+        <li><strong>3 —</strong> Souveräne, lokale KI macht das für <strong>alle 800 Stadtwerke</strong> erreichbar — und dieses Forschungsprogramm liefert Referenzmodell, Evidenz und Artefakte dafür.</li>
+      </ul>
+    </section>
+
+    <!-- 15 · Diskussion: Thesen-Karten -->
+    <section>
+      <div class="kicker">Diskussion · 20 Minuten</div>
+      <h2>Vier Thesen — welche nehmen wir zuerst?</h2>
+      <div class="thesen">
+        <div class="these" data-these>
+          <div class="these-inner">
+            <div class="these-face front"><div class="t-num">THESE 1</div><div class="t-topic">Das Ende der Sachbearbeitung?</div><div class="t-hint">Klicken zum Aufdecken</div></div>
+            <div class="these-face back"><p>„Ein Stadtwerk ohne Sachbearbeiter:innen im Regelbetrieb ist 2035 Realität."</p></div>
+          </div>
+        </div>
+        <div class="these" data-these>
+          <div class="these-inner">
+            <div class="these-face front"><div class="t-num">THESE 2</div><div class="t-topic">Modelle aus China in KRITIS?</div><div class="t-hint">Klicken zum Aufdecken</div></div>
+            <div class="these-face back"><p>„Chinesische Open-Weight-Modelle in kritischer Infrastruktur — verantwortbar oder naiv?"</p></div>
+          </div>
+        </div>
+        <div class="these" data-these>
+          <div class="these-inner">
+            <div class="these-face front"><div class="t-num">THESE 3</div><div class="t-topic">Souveränität auf US-Hardware?</div><div class="t-hint">Klicken zum Aufdecken</div></div>
+            <div class="these-face back"><p>„Lokale KI auf US-Hardware: Selbstbetrug — oder pragmatischer Zwischenschritt zur Souveränität?"</p></div>
+          </div>
+        </div>
+        <div class="these" data-these>
+          <div class="these-inner">
+            <div class="these-face front"><div class="t-num">THESE 4</div><div class="t-topic">Kostensenkung oder Überleben?</div><div class="t-hint">Klicken zum Aufdecken</div></div>
+            <div class="these-face back"><p>„KI im Stadtwerk ist keine Kostenoptimierung — sie ist Kapazitätskompensation für Personal, das es nicht mehr gibt."</p></div>
+          </div>
+        </div>
+      </div>
+      <aside class="notes">Moderationsleitfaden nutzen (eigenes Dokument). Publikum wählen lassen, welche These zuerst —
+        das aktiviert. These 3 ist die Selbst-Adressierung der Appliance-Angriffsfläche.</aside>
+    </section>
+
+  </div>
+</div>
+
+<script src="vendor/reveal/dist/reveal.js"></script>
+<script src="vendor/reveal/plugin/notes/notes.js"></script>
+<script src="data/sturm-kennzahlen.js"></script>
+<script src="data/klaerfall-szenario.js"></script>
+<script src="data/reifegrad-modell.js"></script>
+<script src="js/sturm-module.js"></script>
+<script src="js/klaerfall-module.js"></script>
+<script src="js/reifegrad-module.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

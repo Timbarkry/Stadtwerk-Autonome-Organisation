@@ -1,0 +1,24 @@
+# Generierte Wissensgraph-Artefakte (graphify) — lokal, nicht versionieren
+graphify-out/
+.graphify_analysis.json
+.graphify_semantic_marker
+
+# Abhängigkeiten / Builds
+node_modules/
+dist/
+build/
+
+# Betriebssystem
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs & temporäre Dateien
+*.log
+*.tmp

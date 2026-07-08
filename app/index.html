@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stadtwerk Autonom · Leitstand</title>
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div class="app">
+
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="b-name"><span class="bolt">⚡</span> Stadtwerk Autonom</div>
+      <div class="b-sub">Leitstand · Pilot Marktkommunikation</div>
+    </div>
+    <nav class="nav">
+      <a data-view="leitstand">Leitstand</a>
+      <a data-view="faelle">Klärfälle <span class="nav-count" id="nav-count-faelle"></span></a>
+      <a data-view="eskalationen">Eskalationen <span class="nav-count" id="nav-count-esk"></span></a>
+      <a data-view="betriebsmodus">Betriebsmodus</a>
+      <a data-view="audit">Audit-Trail</a>
+    </nav>
+    <div class="sidebar-foot">
+      Forschungsprototyp (DSR-Artefakt)<br>
+      Simulation — kein Produktivsystem.<br>
+      Agent-Ausgaben deterministisch gescriptet.
+    </div>
+  </aside>
+
+  <div class="main">
+    <header class="topbar">
+      <span class="t-title" id="topbar-title">Leitstand</span>
+      <div class="top-right">
+        <span class="sim-dot" id="sim-dot"></span>
+        <span class="mode-badge" id="mode-badge" title="Klick öffnet den Betriebsmodus"></span>
+        <button id="sim-toggle" class="btn btn-primary">▶ Simulation starten</button>
+      </div>
+    </header>
+    <main id="view"></main>
+  </div>
+
+</div>
+
+<script src="data/reifegrad-modell.js"></script>
+<script src="data/klaerfall-szenario.js"></script>
+<script src="data/faelle-pool.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
