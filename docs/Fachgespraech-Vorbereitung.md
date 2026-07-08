@@ -4,7 +4,6 @@
 > Grundlage: [Projektbeschreibung.md](Projektbeschreibung.md) (Abschnitte 6.5–6.7),
 > [loesungskonzept-praesentation-demo-app.md](loesungskonzept-praesentation-demo-app.md),
 > [stadtwerke-probleme-analyse.md](stadtwerke-probleme-analyse.md) (Zahlen mit Quellen).
-> Persönliche Angaben sind als [PLATZHALTER: …] markiert — vor dem Termin ausfüllen.
 
 ---
 
@@ -129,47 +128,23 @@ A: Am Anfang jedes Workstreams (Wissensbasis = Rigor Cycle) und als eigenständi
 
 ---
 
-## 4. Motivation: Gerüst für eine authentische Antwort
-
-**Struktur (Storyline in 4 Schritten, ca. 90 Sekunden):**
-
-1. **Ausgangspunkt (biografischer Haken):**
-   „Mein Weg zu diesem Thema begann [PLATZHALTER: prägende Station/Erfahrung — z. B. Studium, Projekt, Werkstudententätigkeit, Berührung mit Energiewirtschaft oder Prozessarbeit — 1–2 Sätze]."
-
-2. **Erkenntnis / Reibungspunkt:**
-   „Dabei habe ich erlebt, dass [PLATZHALTER: konkrete selbst erlebte Prozess-Ineffizienz oder Beobachtung, die den Wunsch nach Forschung statt nur Anwendung ausgelöst hat]. Das hat mir gezeigt: Die spannenden Fragen liegen nicht in der Anwendung einzelner Tools, sondern eine Ebene tiefer — wie man solche Systeme **gestaltet, evaluiert und verallgemeinert**."
-
-3. **Warum Forschung, warum jetzt:**
-   „Ich will nicht das fünfte Automatisierungsprojekt umsetzen, sondern das Wissen erzeugen, das solchen Projekten fehlt. Der Zeitpunkt ist einmalig: Agentische KI wird gerade reif, während der Stadtwerkesektor unter maximalem Handlungsdruck steht — diese Lücke zwischen Technologiereife und Gestaltungswissen ist genau das Fenster für die Wirtschaftsinformatik. [PLATZHALTER: optional persönlicher Bezug zur Energiewende/zum öffentlichen Sektor als Sinnstifter.]"
-
-4. **Warum hier, warum diese beiden Lehrstühle:**
-   „Diese Stelle verbindet genau die zwei Dinge, die mein Programm braucht: die Prozess- und Mining-Tiefe [Anschluss an den Prozess-/Mining-Schwerpunkt] und die DSR-Methodik samt internationaler Community [Anschluss an den DSR-/BPM-Schwerpunkt]. [PLATZHALTER: angestrebtes Rollenprofil — z. B. Promotion mit Ziel X, Koordinationsrolle, Praxis-Brücke — und ggf. 1 Satz zu persönlichen Rahmenbedingungen/regionalem Bezug.]"
-
-**Regeln für die Antwort:**
-- Konkret vor abstrakt: eine echte erlebte Situation schlägt jede Floskel.
-- Nichts behaupten, was nicht durch den Lebenslauf gedeckt ist.
-- Die Demo als Beleg der eigenen Arbeitsweise erwähnen dürfen — aber die Motivation muss von der Person handeln, nicht vom Artefakt.
-
----
-
-## 5. Die 10 wahrscheinlichsten kritischen Fragen — mit starken Kurzantworten
+## 4. Die 10 wahrscheinlichsten kritischen Fragen — mit starken Kurzantworten
 
 | # | Frage | Starke Kurzantwort |
 |---|---|---|
 | 1 | **„Ist das nicht nur Beratung statt Forschung?"** | „Beratung löst das Problem eines Kunden — Forschung erzeugt übertragbares Design-Wissen. Meine Deliverables sind nicht Implementierungen, sondern ein evaluiertes Referenzmodell, Design-Prinzipien und Benchmarks — publizierbar und über den Einzelfall hinaus gültig. Die Praxisnähe ist dabei kein Makel, sondern der Relevance Cycle nach Hevner." |
 | 2 | **„Was ist Ihr theoretischer Beitrag?"** | „Auf drei Ebenen nach Gregor & Hevner: kurzfristig situierte Artefakte (Agent, Benchmark), mittelfristig Design-Prinzipien für vertrauenswürdige autonome Prozesse und das Referenzmodell L0–L5, langfristig ein Beitrag zur Theorie der Mensch-KI-Arbeitsteilung in Kernprozessen — wann welche Autonomiestufe soziotechnisch tragfähig ist. Das ist präskriptives Wissen, der originäre Beitragstyp der gestaltungsorientierten WI." |
-| 3 | **„Warum sind Sie für eine Forschungslaufbahn geeignet?"** | „Drei Belege: Erstens habe ich für diese Bewerbung selbst ein DSR-Artefakt gebaut und methodisch eingeordnet — das zeigt, dass ich gestaltungsorientiert arbeiten *und* reflektieren kann. Zweitens [PLATZHALTER: akademischer Beleg — Abschlussarbeit, Note, ggf. Publikation/Projekt]. Drittens [PLATZHALTER: persönliche Eigenschaft mit Beleg — z. B. Ausdauer/Selbstorganisation anhand konkreter Erfahrung]. Und ich weiß, worauf ich mich einlasse: Forschung heißt Reviews, Ablehnungen und lange Zyklen — das schreckt mich nicht, das ist der Preis für Tiefe." |
-| 4 | **„Wie messen Sie den Erfolg des Forschungsprogramms?"** | „Auf drei Ebenen mit klaren Indikatoren: wissenschaftlich — Publikationen bei ICIS/ECIS/WI und in Journals wie BISE sowie Zitationen des Referenzmodells; praktisch — produktive Artefakte im Living Lab mit messbaren Prozess-KPIs (Durchlaufzeit, Kosten und Energie pro Fall, Eskalationsquote); strukturell — eingeworbene Drittmittel (BMBF, BMWK, EU Horizon, Industrie-Co-Funding) und ein wachsendes Partnernetz. Jeder Workstream bekommt Meilensteine, die diese drei Ebenen bedienen." |
-| 5 | **„Was, wenn Partner-Stadtwerke abspringen?"** | „Dreifache Absicherung: Erstens mehrere Partner unterschiedlicher Größe statt Abhängigkeit von einem — das ist zugleich methodisch gewollt (Replikationslogik). Zweitens sinkt die Einstiegshürde durch das Appliance-Konzept: identische, lokale Testbeds ohne Cloud-Freigabeprozesse. Drittens sind Teile des Programms feldunabhängig — Benchmarking (WS3) und das Referenzmodell laufen auch mit synthetischen bzw. öffentlichen Daten weiter. Und der Leidensdruck der Branche ist dokumentiert hoch: 86 % klagen über Regulatorik, nur 48 % hatten ein gutes Geschäftsjahr (EY/BDEW Stadtwerkestudie 2025) — das Interesse an Entlastung ist strukturell, nicht konjunkturell." |
-| 6 | **„Ist ‚autonomes Stadtwerk' angesichts EU AI Act und KRITIS nicht naiv?"** | „Nein — die Regulatorik ist bei mir keine Randnotiz, sondern Designparameter: Der AI Act stuft KI in kritischer Infrastruktur als Hochrisiko ein und verlangt u. a. Risikomanagement, Protokollierung und menschliche Aufsicht (Umsetzungsfrist August 2026; Quelle: EU-AI-Act-Analysen in meiner Recherche). Genau deshalb ist mein Modell gestuft (L0–L5) und Governance ein eigener Workstream. Die Forschungsfrage lautet nicht ‚Wie umgehen wir Aufsicht?', sondern ‚Wie gestalten wir sie so, dass Autonomie und Compliance zusammen skalieren?'" |
-| 7 | **„Warum sollte ein Stadtwerk sensible Prozessdaten für Ihre Forschung öffnen?"** | „Weil die Daten das Haus nicht verlassen: On-Premise-Betrieb ist das Kernversprechen des Designs — Analyse und Modelle laufen lokal beim Partner. Das Stadtwerk erhält im Gegenzug unmittelbaren Nutzen: Transparenz über eigene Prozesse durch Mining und pilotierte Entlastung im Klärfallmanagement. Das ist der klassische Living-Lab-Tausch: Datenzugang gegen Erkenntnis plus Werkzeug." |
-| 8 | **„Ihre Demo ist doch nur simuliert — wo ist die Substanz?"** | „Bewusst und transparent simuliert: deterministisches Replay statt Live-Risiko, echtes annotiertes EDIFACT/UTILMD als Material. Nach DSR-Logik ist das eine frühe Instanziierung zur Demonstration — Peffers' Schritt 4 —, nicht die Evaluation; die folgt naturalistisch im Living Lab. Dass das Artefakt in kurzer Zeit von einer Person mit agentischer KI gebaut wurde, ist selbst ein Datenpunkt für die These des Vortrags." |
-| 9 | **„Ist die Stadtwerke-Nische nicht zu klein — wie generalisieren Sie?"** | „Die Nische ist der Forschungsvorteil, nicht die Grenze: hochstandardisierte Prozesse, dokumentierter Leidensdruck, ein regulatorischer Extremfall (KRITIS). Design-Wissen, das hier trägt — Autonomiestufen, Governance-Mechanismen, souveräne Architektur — überträgt sich auf andere regulierte, prozessintensive Domänen: Versicherungen, Banken, öffentliche Verwaltung. Kontextgebundenheit und Übertragbarkeit von Design-Wissen explizit zu machen, ist genau die Linie der JAIS-2020-Arbeit zur Wissensakkumulation in DSR." |
-| 10 | **„Was, wenn der KI-Hype dreht und die Technologie die Erwartungen nicht erfüllt?"** | „Dann ist mein Programm eines der wenigen, das belastbar sagen kann, *was übrig bleibt*: Benchmarks und Feldevaluationen liefern Evidenz statt Anekdoten — auch negative Ergebnisse sind publizierbares Wissen. Zwei Drittel des Programms sind zudem hype-robust: Prozess-Mining, Referenzmodellierung und Governance-Forschung behalten ihren Wert bei jeder Technologiegeneration. Und der Problemdruck — 487.000 unbesetzbare Stellen, 8,2 Mrd. € Bürokratielast (KOFA/IW Köln; EY/BDEW 2025) — verschwindet nicht mit dem Hype." |
+| 3 | **„Wie messen Sie den Erfolg des Forschungsprogramms?"** | „Auf drei Ebenen mit klaren Indikatoren: wissenschaftlich — Publikationen bei ICIS/ECIS/WI und in Journals wie BISE sowie Zitationen des Referenzmodells; praktisch — produktive Artefakte im Living Lab mit messbaren Prozess-KPIs (Durchlaufzeit, Kosten und Energie pro Fall, Eskalationsquote); strukturell — eingeworbene Drittmittel (BMBF, BMWK, EU Horizon, Industrie-Co-Funding) und ein wachsendes Partnernetz. Jeder Workstream bekommt Meilensteine, die diese drei Ebenen bedienen." |
+| 4 | **„Was, wenn Partner-Stadtwerke abspringen?"** | „Dreifache Absicherung: Erstens mehrere Partner unterschiedlicher Größe statt Abhängigkeit von einem — das ist zugleich methodisch gewollt (Replikationslogik). Zweitens sinkt die Einstiegshürde durch das Appliance-Konzept: identische, lokale Testbeds ohne Cloud-Freigabeprozesse. Drittens sind Teile des Programms feldunabhängig — Benchmarking (WS3) und das Referenzmodell laufen auch mit synthetischen bzw. öffentlichen Daten weiter. Und der Leidensdruck der Branche ist dokumentiert hoch: 86 % klagen über Regulatorik, nur 48 % hatten ein gutes Geschäftsjahr (EY/BDEW Stadtwerkestudie 2025) — das Interesse an Entlastung ist strukturell, nicht konjunkturell." |
+| 5 | **„Ist ‚autonomes Stadtwerk' angesichts EU AI Act und KRITIS nicht naiv?"** | „Nein — die Regulatorik ist bei mir keine Randnotiz, sondern Designparameter: Der AI Act stuft KI in kritischer Infrastruktur als Hochrisiko ein und verlangt u. a. Risikomanagement, Protokollierung und menschliche Aufsicht (Umsetzungsfrist August 2026; Quelle: EU-AI-Act-Analysen in meiner Recherche). Genau deshalb ist mein Modell gestuft (L0–L5) und Governance ein eigener Workstream. Die Forschungsfrage lautet nicht ‚Wie umgehen wir Aufsicht?', sondern ‚Wie gestalten wir sie so, dass Autonomie und Compliance zusammen skalieren?'" |
+| 6 | **„Warum sollte ein Stadtwerk sensible Prozessdaten für Ihre Forschung öffnen?"** | „Weil die Daten das Haus nicht verlassen: On-Premise-Betrieb ist das Kernversprechen des Designs — Analyse und Modelle laufen lokal beim Partner. Das Stadtwerk erhält im Gegenzug unmittelbaren Nutzen: Transparenz über eigene Prozesse durch Mining und pilotierte Entlastung im Klärfallmanagement. Das ist der klassische Living-Lab-Tausch: Datenzugang gegen Erkenntnis plus Werkzeug." |
+| 7 | **„Ihre Demo ist doch nur simuliert — wo ist die Substanz?"** | „Bewusst und transparent simuliert: deterministisches Replay statt Live-Risiko, echtes annotiertes EDIFACT/UTILMD als Material. Nach DSR-Logik ist das eine frühe Instanziierung zur Demonstration — Peffers' Schritt 4 —, nicht die Evaluation; die folgt naturalistisch im Living Lab. Dass das Artefakt in kurzer Zeit von einer Person mit agentischer KI gebaut wurde, ist selbst ein Datenpunkt für die These des Vortrags." |
+| 8 | **„Ist die Stadtwerke-Nische nicht zu klein — wie generalisieren Sie?"** | „Die Nische ist der Forschungsvorteil, nicht die Grenze: hochstandardisierte Prozesse, dokumentierter Leidensdruck, ein regulatorischer Extremfall (KRITIS). Design-Wissen, das hier trägt — Autonomiestufen, Governance-Mechanismen, souveräne Architektur — überträgt sich auf andere regulierte, prozessintensive Domänen: Versicherungen, Banken, öffentliche Verwaltung. Kontextgebundenheit und Übertragbarkeit von Design-Wissen explizit zu machen, ist genau die Linie der JAIS-2020-Arbeit zur Wissensakkumulation in DSR." |
+| 9 | **„Was, wenn der KI-Hype dreht und die Technologie die Erwartungen nicht erfüllt?"** | „Dann ist mein Programm eines der wenigen, das belastbar sagen kann, *was übrig bleibt*: Benchmarks und Feldevaluationen liefern Evidenz statt Anekdoten — auch negative Ergebnisse sind publizierbares Wissen. Zwei Drittel des Programms sind zudem hype-robust: Prozess-Mining, Referenzmodellierung und Governance-Forschung behalten ihren Wert bei jeder Technologiegeneration. Und der Problemdruck — 487.000 unbesetzbare Stellen, 8,2 Mrd. € Bürokratielast (KOFA/IW Köln; EY/BDEW 2025) — verschwindet nicht mit dem Hype." |
 
 ---
 
-## 6. Eigene Rückfragen an die Professoren (5 Kandidaten)
+## 5. Eigene Rückfragen an die Professoren (5 Kandidaten)
 
 *(Zeigen Vorbereitung und echtes Interesse; 2–3 stellen, nach Gesprächsverlauf wählen.)*
 

@@ -30,7 +30,6 @@
 | B2 | Living Lab konkretisieren (Partner-Modell, Appliance-Testbed, Förderlinien) | offen |
 | B3 | Publikations- & Wirkungsstrategie (ICIS/ECIS/WI/BISE + Praxis-Transfer) | offen |
 | B4 | Kernbotschaften-Folie (3 Sätze) | offen |
-| **Abhängig von Spur D** | B-Folien brauchen Personalisierung (Rolle, eigene Forschungsfragen) | — |
 
 ## Spur C — Begleitdokumente (Deliverables 2 + 3)
 
@@ -38,24 +37,12 @@
 |---|---|---|
 | C1 | Moderationsleitfaden für die 20-Min-Diskussion (Eröffnung, Thesen, Moderationstechniken, Notfall-Szenarien) | **Entwurf durch Agent in Arbeit** |
 | C2 | Vorbereitungsdokument 2:1-Fachgespräch (DSR/ADR/Fallstudien/Prozess-Mining-Q&A, ICIS-Begründung, kritische Fragen + Antworten) | **Entwurf durch Agent in Arbeit** |
-| C3 | Review + Personalisierung beider Dokumente | offen (nach D) |
-
-## Spur D — Personalisierung (Input erforderlich!)
-
-Ohne diese Angaben bleiben Vortrag und Dokumente generisch — Erfolgskriterium
-„persönlich & authentisch" ist sonst nicht erfüllbar:
-
-1. **Werdegang:** Studium, Praxiserfahrung, ggf. bisherige Forschung/Publikationen?
-2. **Rollenwunsch:** Promotion, PostDoc, Koordination, Praxis-Brücke?
-3. **Eigene Forschungsfrage(n):** Welche der vier Beispiel-Fragen aus der
-   Projektbeschreibung (6.6) passt am besten — oder eine eigene?
-4. **Bezug zur Institution:** Bezüge zum „FUL" / zu laufenden Projekten der Lehrstühle?
-5. **Logistik Vortragstag:** Termin? Eigener Laptop + HDMI? Beamer-Auflösung bekannt?
+| C3 | Review beider Dokumente | offen |
 
 ## Reihenfolge / Abhängigkeiten
 
 ```
 A1–A3 (Prototyp, heute) ──► A4–A8 (App-Ausbau)
 C1–C2 (Entwürfe, heute) ──► C3 (Review)  ──┐
-D (Nutzer-Input)         ──► B1–B4         ──┴──► Generalprobe (Timing 25 min)
+B1–B4                                       ──┴──► Generalprobe (Timing 25 min)
 ```

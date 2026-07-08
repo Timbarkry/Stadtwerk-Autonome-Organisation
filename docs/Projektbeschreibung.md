@@ -105,7 +105,7 @@ Energiewende & Dezentralisierung (PV, Wärmepumpen, E‑Mobilität, Speicher), *
 - **Wirkungs‑ & Publikationsstrategie** (u. a. ICIS, ECIS, WI, HICSS; BISE/Business & Information Systems Engineering; Praxis‑Transfer)
 
 ### 6.6 Persönliche Rolle, Forschungsfragen & Methoden
-- **Angestrebte Rolle** («Platzhalter – individuell»): z. B. Brückenbauer:in zwischen Praxis & Forschung, „Artefakt‑Architekt:in", Programmkoordination.
+- **Angestrebte Rolle:** z. B. Brückenbauer:in zwischen Praxis & Forschung, „Artefakt‑Architekt:in", Programmkoordination.
 - **Persönliche Forschungsfragen (Beispiele, adaptierbar):**
   - Wie lassen sich **agentische KI‑Systeme** so gestalten, dass sie **Ende‑zu‑Ende‑Marktkommunikation** autonom und **compliant** ausführen? (DSR)
   - Welche **Governance‑/Aufsichtsmechanismen** ermöglichen vertrauenswürdige „Human‑on‑the‑loop"‑Kontrolle im hochautonomen Back‑Office? (ADR/Fallstudie)
@@ -158,14 +158,3 @@ Energiewende & Dezentralisierung (PV, Wärmepumpen, E‑Mobilität, Speicher), *
 - **Persönlich & authentisch** – eigene Rolle, Fragen, Methoden, Motivation klar erkennbar.
 - **Diskussions‑ & gesprächssicher** – Moderation und 2:1 souverän vorbereitet.
 
----
-
-## 10. Offene Punkte / Personalisierung
-
-Für die spätere Ausarbeitung noch zu ergänzen (Platzhalter im Material):
-
-- **Name, Hintergrund & bisherige Erfahrung** (Studium, Praxis, ggf. bisherige Forschung/Publikationen).
-- **Konkrete persönliche Forschungsfragen** und **bevorzugte Methoden** (Feinschliff).
-- **Gewünschtes Rollenprofil** (z. B. Promotion, Koordination, Praxis‑Brücke).
-- **Format des Foliendecks** (Vorschlag: reveal.js‑HTML; alternativ Marp‑Markdown oder PowerPoint).
-- **Bezüge zur konkreten Institution/zum „FUL"** und zu laufenden Projekten der Lehrstühle.

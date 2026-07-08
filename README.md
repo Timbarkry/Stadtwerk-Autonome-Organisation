@@ -64,7 +64,5 @@ dokumentiert.
 
 ## Hinweise
 
-- Persönliche Angaben in den Unterlagen sind als `[PLATZHALTER: …]` markiert und vor
-  einem Termin auszufüllen.
 - Der Ordner `graphify-out/` (generierte Wissensgraph-Artefakte) ist nicht Teil des
   Repositorys und wird bei Bedarf lokal neu erzeugt.
