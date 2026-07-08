@@ -59,7 +59,7 @@ app/
 
 Inhalte anpassen = nur `data/*.js` bearbeiten.
 
-## Noch offen (siehe ../projektplan.md)
+## Noch offen (siehe ../docs/projektplan.md)
 
 - Szenario Netzanschluss-Antrag als dritter ★ Demo-Fall (Schmerzpunkt #2)
 - Modul 4: LLM-Replay (vorab mit Anthropic API generierte Antworten, Streaming-Optik)

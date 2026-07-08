@@ -3,6 +3,9 @@ graphify-out/
 .graphify_analysis.json
 .graphify_semantic_marker
 
+# QA-/Review-Artefakte (Slide-Exporte) — lokal, nicht ins Repo
+_qa/
+
 # Abhängigkeiten / Builds
 node_modules/
 dist/

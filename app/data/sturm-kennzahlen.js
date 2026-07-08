@@ -1,4 +1,4 @@
-/* Modul 1 — „Der perfekte Sturm": belegte Kennzahlen aus stadtwerke-probleme-analyse.md */
+/* Modul 1 — „Der perfekte Sturm": belegte Kennzahlen aus docs/stadtwerke-probleme-analyse.md */
 window.STURM_KENNZAHLEN = [
   { wert: "346", einheit: "Mrd. €", label: "Finanzierungslücke Netzausbau & Wärmewende bis 2045", quelle: "PwC/KfW 2025" },
   { wert: "487.029", einheit: "", label: "Rechnerisch unbesetzbare Stellen — die Fachkräftelücke", quelle: "KOFA/IW Köln 2024" },

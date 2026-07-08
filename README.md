@@ -30,14 +30,14 @@ Leitgedanken:
 
 | Datei / Ordner | Inhalt |
 |---|---|
-| [Projektbeschreibung.md](Projektbeschreibung.md) | Projekt-Steckbrief: Kontext, Ziele, Zielgruppe, Storyline, Deliverables |
-| [Rechercheanfrage-Branchenprobleme.md](Rechercheanfrage-Branchenprobleme.md) | Copy-paste-fertige KI-Rechercheanfrage zu den Branchenproblemen |
-| [stadtwerke-probleme-analyse.md](stadtwerke-probleme-analyse.md) | Branchen-Problemanalyse mit belegten Zahlen und Quellen |
-| [loesungskonzept-praesentation-demo-app.md](loesungskonzept-praesentation-demo-app.md) | Lösungskonzept: Präsentation als interaktives Demo-Artefakt |
-| [dgx-spark-agent-plattform-machbarkeit.md](dgx-spark-agent-plattform-machbarkeit.md) | Machbarkeit einer souveränen KI-Appliance (Edge-Betrieb) |
-| [Fachgespraech-Vorbereitung.md](Fachgespraech-Vorbereitung.md) | Vorbereitung 2:1-Fachgespräch: WI-Forschungsmethoden, ICIS, Motivation |
-| [Moderationsleitfaden-Diskussion.md](Moderationsleitfaden-Diskussion.md) | Leitfaden für die moderierte Diskussion nach dem Vortrag |
-| [projektplan.md](projektplan.md) | Projektplan / offene Punkte |
+| [Projektbeschreibung.md](docs/Projektbeschreibung.md) | Projekt-Steckbrief: Kontext, Ziele, Zielgruppe, Storyline, Deliverables |
+| [Rechercheanfrage-Branchenprobleme.md](docs/Rechercheanfrage-Branchenprobleme.md) | Copy-paste-fertige KI-Rechercheanfrage zu den Branchenproblemen |
+| [stadtwerke-probleme-analyse.md](docs/stadtwerke-probleme-analyse.md) | Branchen-Problemanalyse mit belegten Zahlen und Quellen |
+| [loesungskonzept-praesentation-demo-app.md](docs/loesungskonzept-praesentation-demo-app.md) | Lösungskonzept: Präsentation als interaktives Demo-Artefakt |
+| [dgx-spark-agent-plattform-machbarkeit.md](docs/dgx-spark-agent-plattform-machbarkeit.md) | Machbarkeit einer souveränen KI-Appliance (Edge-Betrieb) |
+| [Fachgespraech-Vorbereitung.md](docs/Fachgespraech-Vorbereitung.md) | Vorbereitung 2:1-Fachgespräch: WI-Forschungsmethoden, ICIS, Motivation |
+| [Moderationsleitfaden-Diskussion.md](docs/Moderationsleitfaden-Diskussion.md) | Leitfaden für die moderierte Diskussion nach dem Vortrag |
+| [projektplan.md](docs/projektplan.md) | Projektplan / offene Punkte |
 | [app/](app/) | Interaktive Demo-App „Stadtwerk Autonom · Leitstand" (offline-fähig) |
 
 ---
@@ -57,7 +57,7 @@ Details und empfohlener Demo-Ablauf: [app/README.md](app/README.md).
 
 ## Status & Weiterarbeit
 
-Offene Punkte und geplante Ausbaustufen sind in [projektplan.md](projektplan.md)
+Offene Punkte und geplante Ausbaustufen sind in [projektplan.md](docs/projektplan.md)
 dokumentiert.
 
 ---
